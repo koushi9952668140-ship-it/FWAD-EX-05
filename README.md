@@ -117,4 +117,5 @@ OUTPUT:
 <img width="1917" height="920" alt="Screenshot 2026-12-20 171122" src="https://github.com/user-attachments/assets/0bfcca43-db7d-4eff-b4e5-d6df656ce655" />
 
 RESULT:
+
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
